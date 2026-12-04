@@ -1,0 +1,18 @@
+DATA SOURCES
+============
+
+1) Smart meter energy consumption data (Kaggle)
+   Source of: household electricity consumption readings from London smart meters (the main energy dataset), plus related household info such as ACORN groups.
+   https://www.kaggle.com/datasets/jeanmidev/smart-meters-in-london
+
+2) London weather data (Kaggle)
+   Source of: daily weather data for London (temperature, rain, sunshine, etc.) used as weather features.
+   https://www.kaggle.com/datasets/emmanuelfwerr/london-weather-data
+
+3) Smart meter energy use data in London households and tarrifs (London Datastore)
+   Source of: the original/official smart meter dataset (UK Power Networks Low Carbon London project), which is the origin of the Kaggle smart meter data.
+   https://data.london.gov.uk/dataset/smartmeter-energy-use-data-in-london-households
+
+4) UK bank holidays (GOV.UK)
+   Source of: official UK bank holiday dates, used as a holiday feature.
+   https://www.gov.uk/bank-holidays
